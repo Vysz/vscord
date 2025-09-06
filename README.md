@@ -147,3 +147,5 @@ This project is licensed under the MIT License - see the [LICENSE](LICENSE) file
 [shield-workflows-cd]: https://github.com/leonardssh/vscord/actions/workflows/CD.yml/badge.svg
 [gitter-vscord-support]: https://gitter.im/LeonardSSH/vscord-support?utm_source=badge&utm_medium=badge&utm_campaign=pr-badge
 [shield-gitter-support]: https://img.shields.io/badge/gitter-support%20chat-green?color=40aa8b
+
+:)
